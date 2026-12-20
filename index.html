@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CekMatic — Asisten Diagnosa Awal Motor Matic Injeksi</title>
+    <meta
+      name="description"
+      content="Cek dugaan awal kerusakan motor matic injeksi secara gratis dan instan, lengkap dengan tingkat urgensi, saran penanganan, dan perkiraan biaya servis."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER / NAVIGASI -->
+    <header class="site-header no-print">
+      <div class="container header-inner">
+        <button
+          type="button"
+          class="brand"
+          data-go="beranda"
+          aria-label="Kembali ke beranda CekMatic"
+        >
+          <span class="brand-icon" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="6" cy="15.5" r="2.6" />
+              <circle cx="18" cy="15.5" r="2.6" />
+              <path d="M18 15.5l-2.3-9.5" />
+              <path d="M13.2 6h3.5" />
+              <path d="M3.5 12.5a2.8 2.8 0 0 1 2.5-2h3.5l1.6 4.8h3.4l2-5.8" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">CekMatic</span>
+            <span class="brand-tag">Asisten Motor Matic</span>
+          </span>
+        </button>
+
+        <nav class="nav-tabs" aria-label="Navigasi utama">
+          <button type="button" class="nav-btn active" data-view="beranda">
+            Beranda
+          </button>
+          <button type="button" class="nav-btn" data-view="diagnosa">
+            Diagnosa
+          </button>
+          <button type="button" class="nav-btn" data-view="hasil">Hasil</button>
+        </nav>
+
+        <button
+          type="button"
+          class="btn btn-primary btn-sm header-cta"
+          data-go="diagnosa"
+        >
+          Cek Motor
+        </button>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- ==================== VIEW 1: BERANDA ==================== -->
+      <section id="view-beranda" class="view active">
+        <!-- HERO SECTION -->
+        <div class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <span class="hero-eyebrow">
+                <span class="dot"></span> Gratis &bull; Tanpa Daftar &bull;
+                Hasil Instan
+              </span>
+              <h1>
+                Motor Matic Mulai Aneh? Cek Dugaan Kerusakannya Sebelum ke
+                Bengkel.
+              </h1>
+              <p class="hero-desc">
+                Pilih keluhan yang Anda rasakan—mulai dari tarikan gredek, susah
+                distarter, boros bensin, hingga rem kurang pakem. Dapatkan
+                dugaan penyebab, tingkat bahaya, estimasi biaya servis, dan
+                ringkasan siap bawa ke mekanik.
+              </p>
+              <div class="hero-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-lg"
+                  data-go="diagnosa"
+                >
+                  Mulai Diagnosa Sekarang
+                  <svg
+                    class="icon-inline"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14" />
+                    <path d="M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+                <a href="#cara-kerja" class="btn btn-ghost-light btn-lg"
+                  >Cara Kerja</a
+                >
+              </div>
+              <div class="hero-trust">
+                <span>&#10003; Tidak perlu akun</span>
+                <span>&#10003; Panduan aman berkendara</span>
+                <span>&#10003; Siap salin ke WhatsApp bengkel</span>
+              </div>
+            </div>
+
+            <!-- MOCKUP PREVIEW HASIL -->
+            <div class="hero-visual" aria-hidden="true">
+              <div class="preview-card">
+                <div class="preview-top">
+                  <span class="preview-label">Contoh Ringkasan Diagnosa</span>
+                  <span class="badge badge-warn">Cek Segera</span>
+                </div>
+                <div class="preview-result">
+                  <div class="preview-title">Komponen CVT Aus</div>
+                  <div class="preview-sub">
+                    Roller, V-Belt, atau Kampas Ganda
+                  </div>
+                  <div class="preview-score-row">
+                    <span>Tingkat kecocokan</span>
+                    <strong>79%</strong>
+                  </div>
+                  <div class="preview-bar">
+                    <div class="preview-fill" style="width: 79%"></div>
+                  </div>
+                </div>
+                <div class="preview-meta">
+                  <div class="preview-meta-box">
+                    <span class="pm-label">Gejala terdeteksi</span>
+                    <span class="pm-val">Gredek &amp; Tarikan Berat</span>
+                  </div>
+                  <div class="preview-meta-box">
+                    <span class="pm-label">Estimasi servis umum</span>
+                    <span class="pm-val">Rp50rb – Rp350rb</span>
+                  </div>
+                </div>
+                <div class="preview-tip">
+                  <strong>Saran awal:</strong> Bersihkan rumah CVT dari debu dan
+                  cek keausan roller serta keretakan v-belt.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STATISTIK RINGKAS -->
+        <div class="stats-strip">
+          <div class="container stats-grid">
+            <div class="stat-item">
+              <strong>7</strong>
+              <span>Kelompok masalah utama</span>
+            </div>
+            <div class="stat-item">
+              <strong>18</strong>
+              <span>Gejala harian terlengkap</span>
+            </div>
+            <div class="stat-item">
+              <strong>&lt; 1 Menit</strong>
+              <span>Estimasi waktu pengecekan</span>
+            </div>
+            <div class="stat-item">
+              <strong>100% Gratis</strong>
+              <span>Langsung pakai di HP &amp; laptop</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AREA PEMERIKSAAN -->
+        <div class="section-block">
+          <div class="container">
+            <div class="section-header-center">
+              <span class="section-kicker">Cakupan Pemeriksaan</span>
+              <h2>Keluhan Apa yang Sedang Dialami Motor Anda?</h2>
+              <p>
+                Pilih salah satu kategori di bawah ini untuk langsung menuju
+                gejala yang sesuai.
+              </p>
+            </div>
+
+            <div class="area-grid">
+              <button
+                type="button"
+                class="area-card"
+                data-jump-cat="kelistrikan"
+              >
+                <div class="area-icon ic-blue">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                  </svg>
+                </div>
+                <h3>Kelistrikan &amp; Aki</h3>
+                <p>
+                  Starter elektrik bunyi tek-tek, lampu redup, klakson lemah,
+                  atau speedometer berkedip.
+                </p>
+                <span class="area-link">Cek gejala &rarr;</span>
+              </button>
+
+              <button type="button" class="area-card" data-jump-cat="mesin">
+                <div class="area-icon ic-teal">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"
+                    />
+                  </svg>
+                </div>
+                <h3>Mesin, Busi &amp; Injeksi</h3>
+                <p>
+                  Susah dihidupkan, mesin brebet saat digas, tiba-tiba mati
+                  pelan, atau boros bahan bakar.
+                </p>
+                <span class="area-link">Cek gejala &rarr;</span>
+              </button>
+
+              <button type="button" class="area-card" data-jump-cat="cvt">
+                <div class="area-icon ic-amber">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                      d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
+                    />
+                  </svg>
+                </div>
+                <h3>CVT, Tarikan &amp; Suara</h3>
+                <p>
+                  Getaran gredek di tarikan awal, bunyi berdecit di boks kiri,
+                  akselerasi berat, atau top speed turun.
+                </p>
+                <span class="area-link">Cek gejala &rarr;</span>
+              </button>
+
+              <button type="button" class="area-card" data-jump-cat="rem">
+                <div class="area-icon ic-rose">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"
+                    />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                </div>
+                <h3>Rem, Oli &amp; Indikator</h3>
+                <p>
+                  Rem kurang pakem, bunyi gesekan besi saat mengerem, rembesan
+                  oli, atau indikator panel menyala.
+                </p>
+                <span class="area-link">Cek gejala &rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARA KERJA -->
+        <div id="cara-kerja" class="section-block section-alt">
+          <div class="container">
+            <div class="section-header-center">
+              <span class="section-kicker">Mudah Digunakan</span>
+              <h2>Tiga Langkah Mengetahui Kondisi Motor Anda</h2>
+            </div>
+
+            <div class="steps-grid">
+              <div class="step-card">
+                <div class="step-num">01</div>
+                <h3>Pilih Keluhan Motor</h3>
+                <p>
+                  Centang gejala yang terasa saat motor dikendarai. Gunakan
+                  kolom pencarian atau filter kategori agar lebih cepat.
+                </p>
+              </div>
+              <div class="step-card">
+                <div class="step-num">02</div>
+                <h3>Analisis Probabilitas</h3>
+                <p>
+                  Sistem membandingkan kombinasi gejala Anda untuk mengurutkan
+                  dugaan penyebab paling mungkin secara objektif.
+                </p>
+              </div>
+              <div class="step-card">
+                <div class="step-num">03</div>
+                <h3>Terima Panduan Praktis</h3>
+                <p>
+                  Lihat tingkat urgensi keselamatan, saran cek awal, perkiraan
+                  biaya servis, dan salin ringkasannya untuk mekanik.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="section-block">
+          <div class="container faq-wrap">
+            <div class="section-header-center">
+              <span class="section-kicker">Pertanyaan Umum</span>
+              <h2>Hal yang Sering Ditanyakan</h2>
+            </div>
+
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>
+                  Apakah hasil CekMatic bisa menggantikan pemeriksaan mekanik?
+                </summary>
+                <p>
+                  Tidak. CekMatic membantu memberi gambaran awal agar Anda lebih
+                  siap, tahu bagian mana yang sebaiknya diperiksa lebih dulu,
+                  dan terhindar dari salah estimasi biaya sebelum pemeriksaan
+                  fisik oleh mekanik.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  Motor matic jenis apa saja yang cocok menggunakan layanan ini?
+                </summary>
+                <p>
+                  CekMatic dirancang untuk sepeda motor matic injeksi harian
+                  berbagai merek umum di Indonesia (110cc–160cc), baik untuk
+                  keluhan kelistrikan, CVT, pengapian, bahan bakar, oli, maupun
+                  pengereman.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  Bagaimana cara memanfaatkan hasil diagnosa saat ke bengkel?
+                </summary>
+                <p>
+                  Pada halaman Hasil tersedia tombol
+                  <strong>Salin Ringkasan</strong> untuk dikirim via WhatsApp ke
+                  bengkel langganan dan tombol
+                  <strong>Cetak / Simpan PDF</strong> sebagai catatan pengecekan
+                  Anda.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary>Apakah data kendaraan saya aman?</summary>
+                <p>
+                  Seluruh proses berjalan langsung di perangkat Anda tanpa
+                  registrasi dan tanpa menyimpan data pribadi ke server luar.
+                  Riwayat pengecekan hanya tersimpan sementara di browser Anda
+                  dan bisa dihapus kapan saja.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA PENUTUP -->
+        <div class="section-block cta-wrap">
+          <div class="container">
+            <div class="cta-banner">
+              <div>
+                <h2>Jangan Tunggu Motor Mogok di Jalan</h2>
+                <p>
+                  Kurang dari satu menit untuk mengenali gejala awal motor matic
+                  Anda sekarang.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn btn-light btn-lg"
+                data-go="diagnosa"
+              >
+                Mulai Cek Gratis &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 2: DIAGNOSA ==================== -->
+      <section id="view-diagnosa" class="view" hidden>
+        <div class="container page-pad">
+          <div class="page-head">
+            <h2>Pilih Gejala yang Dialami Motor</h2>
+            <p class="muted">
+              Centang semua gejala yang sesuai. Semakin lengkap gejala yang
+              dipilih, semakin akurat hasil analisanya.
+            </p>
+          </div>
+
+          <!-- INFO KENDARAAN OPSIONAL -->
+          <div class="card card-compact">
+            <div class="optional-head">
+              <span class="optional-label"
+                >Informasi Motor
+                <em
+                  >(opsional, untuk dicantumkan di ringkasan bengkel)</em
+                ></span
+              >
+            </div>
+            <div class="motor-fields">
+              <div class="field">
+                <label for="input-motor">Merek / Tipe Motor</label>
+                <input
+                  type="text"
+                  id="input-motor"
+                  placeholder="Contoh: Vario 125 / Beat / NMAX"
+                  maxlength="60"
+                />
+              </div>
+              <div class="field">
+                <label for="input-tahun">Tahun</label>
+                <input
+                  type="text"
+                  id="input-tahun"
+                  placeholder="Contoh: 2021"
+                  maxlength="10"
+                />
+              </div>
+              <div class="field">
+                <label for="input-km">Odometer (km)</label>
+                <input
+                  type="text"
+                  id="input-km"
+                  placeholder="Contoh: 24.500"
+                  maxlength="20"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- FILTER & PENCARIAN -->
+          <div class="toolbar">
+            <div
+              class="filter-pills"
+              role="tablist"
+              aria-label="Filter kategori gejala"
+            >
+              <button type="button" class="pill active" data-cat="semua">
+                Semua (18)
+              </button>
+              <button type="button" class="pill" data-cat="kelistrikan">
+                Kelistrikan
+              </button>
+              <button type="button" class="pill" data-cat="mesin">
+                Mesin &amp; Bensin
+              </button>
+              <button type="button" class="pill" data-cat="cvt">
+                CVT &amp; Tarikan
+              </button>
+              <button type="button" class="pill" data-cat="rem">
+                Rem &amp; Oli
+              </button>
+            </div>
+            <div class="search-box">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input
+                type="search"
+                id="search-gejala"
+                placeholder="Cari gejala (mis. gredek, rem, asap)..."
+                aria-label="Cari gejala"
+              />
+            </div>
+          </div>
+
+          <div
+            id="validation-msg"
+            class="alert alert-danger"
+            role="alert"
+            hidden
+          >
+            Silakan pilih minimal <strong>1 gejala</strong> terlebih dahulu
+            untuk memulai diagnosa.
+          </div>
+
+          <div
+            id="safety-alert"
+            class="alert alert-safety"
+            role="status"
+            hidden
+          >
+            <strong>Perhatian Keselamatan:</strong> Anda memilih gejala terkait
+            pengereman, kebocoran oli, atau indikator peringatan. Hindari
+            kecepatan tinggi dan segera periksa motor sebelum perjalanan jauh.
+          </div>
+
+          <div id="symptom-list" class="symptom-grid"></div>
+          <div id="symptom-empty" class="empty-filter" hidden>
+            Tidak ada gejala yang cocok dengan pencarian Anda. Coba kata kunci
+            lain atau pilih kategori <strong>Semua</strong>.
+          </div>
+
+          <div class="form-bottom-actions">
+            <button
+              type="button"
+              id="btn-proses-bottom"
+              class="btn btn-primary btn-lg"
+            >
+              Lihat Hasil Diagnosa
+            </button>
+            <button
+              type="button"
+              id="btn-reset"
+              class="btn btn-secondary btn-lg"
+            >
+              Reset Pilihan
+            </button>
+          </div>
+
+          <!-- RIWAYAT LOKAL -->
+          <div id="history-card" class="card history-card" hidden>
+            <div class="history-head">
+              <div>
+                <h3>Riwayat Pengecekan Terakhir</h3>
+                <p class="muted small">
+                  Tersimpan otomatis hanya di browser perangkat ini.
+                </p>
+              </div>
+              <button
+                type="button"
+                id="btn-clear-history"
+                class="btn btn-secondary btn-sm"
+              >
+                Hapus Riwayat
+              </button>
+            </div>
+            <div id="history-list" class="history-list"></div>
+          </div>
+        </div>
+
+        <!-- STICKY ACTION BAR SAAT ADA GEJALA DIPILIH -->
+        <div id="sticky-bar" class="sticky-bar no-print" hidden>
+          <div class="container sticky-inner">
+            <div class="sticky-info">
+              <strong id="sticky-count">0</strong> gejala dipilih
+              <span class="sticky-hint">&bull; Siap dianalisis</span>
+            </div>
+            <div class="sticky-actions">
+              <button
+                type="button"
+                id="btn-reset-sticky"
+                class="btn btn-secondary btn-sm"
+              >
+                Reset
+              </button>
+              <button
+                type="button"
+                id="btn-proses-sticky"
+                class="btn btn-primary btn-sm"
+              >
+                Proses Diagnosa &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: HASIL ==================== -->
+      <section id="view-hasil" class="view" hidden>
+        <div class="container page-pad">
+          <div id="hasil-empty" class="card empty-state">
+            <div class="empty-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </div>
+            <h2>Belum Ada Hasil Diagnosa</h2>
+            <p class="muted">
+              Pilih minimal satu gejala pada halaman Diagnosa untuk mendapatkan
+              rekomendasi penanganan awal.
+            </p>
+            <button type="button" class="btn btn-primary" data-go="diagnosa">
+              Mulai Diagnosa
+            </button>
+          </div>
+
+          <div id="hasil-content" hidden>
+            <!-- KOP CETAK (hanya muncul saat print) -->
+            <div class="print-header print-only">
+              <h1>CekMatic — Ringkasan Diagnosa Awal Motor Matic</h1>
+              <p id="print-timestamp"></p>
+            </div>
+
+            <div class="result-head-bar">
+              <div>
+                <h2>Hasil Diagnosa Awal</h2>
+                <p class="muted small" id="result-meta-text">
+                  Berdasarkan kombinasi gejala yang Anda pilih.
+                </p>
+              </div>
+              <div class="result-actions no-print">
+                <button
+                  type="button"
+                  id="btn-ubah"
+                  class="btn btn-secondary btn-sm"
+                >
+                  Ubah Gejala
+                </button>
+                <button
+                  type="button"
+                  id="btn-copy"
+                  class="btn btn-secondary btn-sm"
+                >
+                  Salin Ringkasan
+                </button>
+                <button
+                  type="button"
+                  id="btn-print"
+                  class="btn btn-primary btn-sm"
+                >
+                  Cetak / Simpan PDF
+                </button>
+              </div>
+            </div>
+
+            <div id="copy-toast" class="toast no-print" hidden>
+              Ringkasan berhasil disalin! Siap ditempel ke WhatsApp bengkel atau
+              catatan Anda.
+            </div>
+
+            <!-- GEJALA & IDENTITAS MOTOR -->
+            <div class="card card-compact">
+              <div id="motor-summary-row" class="motor-summary" hidden></div>
+              <div class="chips-label">Gejala yang dilaporkan:</div>
+              <div id="selected-chips" class="chip-list"></div>
+            </div>
+
+            <!-- KARTU HASIL UTAMA -->
+            <div id="winner-card" class="card winner-card"></div>
+
+            <!-- PERINGKAT KEMUNGKINAN LAIN -->
+            <div class="card">
+              <div class="card-section-head">
+                <h3>Peringkat Kemungkinan Kerusakan Lainnya</h3>
+                <span class="muted small">Total probabilitas: 100%</span>
+              </div>
+              <p class="muted small">
+                Jika pengecekan pertama belum menyelesaikan keluhan, periksa
+                kandidat berikutnya sesuai urutan persentase di bawah ini.
+              </p>
+              <div id="ranking-list" class="ranking-list"></div>
+            </div>
+
+            <!-- CATATAN PENGGUNAAN -->
+            <div class="disclaimer-box">
+              <strong>Penting:</strong> Hasil di atas adalah panduan awal
+              berdasarkan bobot probabilitas gejala dan estimasi biaya servis
+              umum di Indonesia. Pastikan selalu melakukan pemeriksaan fisik
+              bersama mekanik tepercaya sebelum mengganti komponen.
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer no-print">
+      <div class="container footer-inner">
+        <div>
+          <strong>CekMatic</strong> — Asisten diagnosa awal kerusakan umum motor
+          matic injeksi.
+        </div>
+        <div class="footer-note">
+          Berjalan langsung di perangkat Anda &bull; Estimasi biaya bersifat
+          perkiraan umum
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
